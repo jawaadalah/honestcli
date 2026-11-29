@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="honestcli logo" width="160">
+  <img src="assets/logo.png?v=2" alt="honestcli logo" width="160">
 </p>
 
 <h1 align="center">honestcli</h1>
