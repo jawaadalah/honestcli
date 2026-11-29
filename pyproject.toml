@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "honestcli"
+version = "1.0.0"
+description = "Prove whether a CLI command is honest for agent use - deterministic idempotency, dry-run purity and exit-code proofs in sandbox copies. No LLM, no API key."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+keywords = ["cli", "ai-agents", "testing", "idempotency", "dry-run", "verification", "developer-tools"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Testing",
+]
+
+[project.urls]
+Homepage = "https://github.com/jawaadalah/honestcli"
+Repository = "https://github.com/jawaadalah/honestcli"
+
+[project.scripts]
+honestcli = "honestcli:main"
+
+[tool.setuptools]
+py-modules = ["honestcli", "selftest"]
